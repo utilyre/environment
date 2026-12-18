@@ -14,8 +14,8 @@ imagemagick
 imv
 inter-font
 jq
-kakoune
 lf
+librewolf
 moreutils
 mpv
 network-manager-applet
@@ -42,7 +42,6 @@ tesseract
 tig
 tmux
 ttc-iosevka
-ungoogled-chromium-bin
 wl-clipboard
 wlsunset
 wob
