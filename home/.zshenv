@@ -14,6 +14,10 @@ export PASSWORD_STORE_GENERATED_LENGTH=64
 export PASSWORD_STORE_CHARACTER_SET='[:graph:]'
 export PASSWORD_STORE_DIR="$XDG_DATA_HOME/vault"
 
+export SFEED_NEW_AGE=604800
+export SFEED_YANKER='head -c-1 | wl-copy'
+PATH="/opt/sfeed/bin:$PATH"
+
 export ZDOTDIR="$HOME/.config/zsh"
 export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
 export GNUPGHOME="$XDG_DATA_HOME/gnupg"
